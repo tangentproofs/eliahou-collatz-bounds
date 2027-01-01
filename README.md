@@ -33,12 +33,12 @@ Lean sources.
 
 ## Building
 
-This project depends on **Mathlib** (`v4.28.0`). Building Mathlib from source
+This project depends on **Mathlib** (`v4.35.0-rc1`). Building Mathlib from source
 takes a very long time, so you should use pre-built caches instead.
 
 ### Prerequisites
 
-- [Lean 4](https://lean-lang.org/lean4/doc/setup.html) (v4.28.0, via `elan`)
+- [Lean 4](https://lean-lang.org/lean4/doc/setup.html) (v4.35.0-rc1, via `elan`)
 - [Lake](https://github.com/leanprover/lean4/tree/master/src/lake) (bundled with Lean)
 
 ### Steps
